@@ -1,6 +1,4 @@
-
-[Cool React button components with animations~ 😍]
-(https://caferati.me/demo/react-awesome-button)
+[Cool React button components with animations~ 😍](https://caferati.me/demo/react-awesome-button)
 
 [Original Repo](https://github.com/rcaferati/react-awesome-button)
 
